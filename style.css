@@ -12,6 +12,7 @@ body {
 }
 
 main {
+  max-width: 560px;                /* tekst nie rozciąga się na cały ekran */
   padding: 24px;
   text-align: center;
 }
@@ -22,7 +23,13 @@ h1 {
 }
 
 p {
-  font-size: 1.25rem;
+  font-size: 1.1rem;
+  line-height: 1.6;                /* odstęp między liniami */
   color: #57606a;
-  margin: 0;
+  margin: 0 0 16px;
+}
+
+.lead {                            /* kropka = styl dla class="lead" */
+  font-size: 1.25rem;
+  color: #1f2328;
 }
