@@ -4,12 +4,37 @@
   <!-- Ustawienia strony: kodowanie znaków, dopasowanie do telefonu, tytuł karty -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Stanisław Kokociński</title>
-  <meta name="description" content="Stanisław Kokociński: Berlin, Delivery Hero, cloud kitchen finance, travel and good food.">
+  <title>Stanisław Kokociński · Berlin, Delivery Hero</title>
+  <meta name="description" content="Stanisław Kokociński (Stanislaw Kokocinski), based in Berlin. Cloud kitchen finance at Delivery Hero, travel, good food, museums and hiking.">
+  <!-- Główny adres tej wersji językowej (dla Google) -->
+  <link rel="canonical" href="https://stankoko.pl/en/">
+  <!-- Podgląd linku, gdy ktoś wklei go np. na Messengerze albo LinkedInie -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Stanisław Kokociński · Berlin, Delivery Hero">
+  <meta property="og:description" content="Stanisław Kokociński (Stanislaw Kokocinski), based in Berlin. Cloud kitchen finance at Delivery Hero, travel, good food, museums and hiking.">
+  <meta property="og:url" content="https://stankoko.pl/en/">
+  <!-- Dane dla Google: kim jest osoba opisana na stronie (schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Stanisław Kokociński",
+    "alternateName": "Stanislaw Kokocinski",
+    "url": "https://stankoko.pl/",
+    "homeLocation": { "@type": "Place", "name": "Berlin" },
+    "worksFor": { "@type": "Organization", "name": "Delivery Hero" },
+    "knowsLanguage": ["pl", "en", "de"],
+    "sameAs": [
+      "https://github.com/StanKoko",
+      "https://maps.app.goo.gl/QGSAUvFKRDvKxYqa8"
+    ]
+  }
+  </script>
   <!-- Informacja dla Google, że ta strona ma wersje w 3 językach -->
   <link rel="alternate" hreflang="pl" href="https://stankoko.pl/">
   <link rel="alternate" hreflang="en" href="https://stankoko.pl/en/">
   <link rel="alternate" hreflang="de" href="https://stankoko.pl/de/">
+  <link rel="alternate" hreflang="x-default" href="https://stankoko.pl/">
   <!-- Czcionki z Google Fonts: Fraunces do nagłówka, Inter do tekstu -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,7 +55,8 @@
       <a href="../de/" lang="de">DE</a>
     </nav>
 
-    <img class="photo" src="../zdjecie.jpg" alt="Photo of Stanisław Kokociński" width="120" height="120">
+    <!-- Monogram w kółku (na miejsce zdjęcia, gdy będzie nowe) -->
+    <div class="monogram" aria-hidden="true">SK</div>
     <p class="eyebrow">Berlin · Delivery Hero</p>
     <h1>Stanisław Kokociński</h1>
 
@@ -43,7 +69,9 @@
     <p>When I’m off work, I’m usually on the road: with my family
       and beyond. Wherever I go, I look for good food, because the best
       way to get to know a place is through its plate. I’ll never say no
-      to a good museum or a proper mountain hike either.</p>
+      to a good museum or a proper mountain hike either. The places
+      I fell in love with, the ones that left the biggest impression,
+      I keep <a href="https://maps.app.goo.gl/QGSAUvFKRDvKxYqa8" target="_blank" rel="noopener">on this list in Google Maps</a>.</p>
 
     <!-- Lista zainteresowań jako małe "plakietki" -->
     <ul class="tags">
@@ -54,13 +82,6 @@
       <li>📊 Finance</li>
     </ul>
 
-    <!-- Sekcja z linkiem do ulubionych miejsc -->
-    <section class="places">
-      <h2>Places I fell in love with</h2>
-      <p>My list of the places that made the biggest impression on me.</p>
-      <a class="button" href="https://maps.app.goo.gl/QGSAUvFKRDvKxYqa8"
-         target="_blank" rel="noopener">Open the list in Google Maps →</a>
-    </section>
   </main>
 </body>
 </html>

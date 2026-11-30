@@ -57,14 +57,19 @@ body {
   color: var(--akcent);
 }
 
-.photo {                           /* okrągłe zdjęcie */
-  display: block;
-  width: 120px;
-  height: 120px;
+.monogram {                        /* kółko z inicjałami */
+  width: 88px;
+  height: 88px;
   border-radius: 50%;              /* 50% = idealne koło */
-  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   margin-bottom: 24px;
-  border: 4px solid var(--tlo);
+  background: var(--akcent);
+  color: var(--karta);
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 2rem;
+  font-weight: 600;
 }
 
 .eyebrow {                         /* mały napis nad nazwiskiem */
@@ -95,10 +100,20 @@ p {
   color: var(--tekst);
 }
 
+p a {                              /* linki w tekście */
+  color: var(--akcent);
+  font-weight: 500;
+  text-underline-offset: 3px;      /* podkreślenie trochę niżej, ładniej wygląda */
+}
+
+p a:hover {
+  color: #9f3f20;
+}
+
 .tags {                            /* plakietki z zainteresowaniami */
   list-style: none;                /* bez kropek listy */
   padding: 0;
-  margin: 24px 0 32px;
+  margin: 24px 0 0;
   display: flex;
   flex-wrap: wrap;                 /* zawijaj do nowej linii na telefonie */
   gap: 8px;
@@ -110,33 +125,6 @@ p {
   background: var(--tlo);
   font-size: 0.95rem;
   font-weight: 500;
-}
-
-.places {                          /* ramka z linkiem do Map */
-  border-top: 1px solid #e8e0d4;
-  padding-top: 28px;
-}
-
-h2 {
-  font-family: "Fraunces", Georgia, serif;
-  font-size: 1.35rem;
-  margin: 0 0 8px;
-}
-
-.button {                          /* wygląd przycisku z linkiem */
-  display: inline-block;
-  margin-top: 8px;
-  padding: 12px 22px;
-  border-radius: 999px;
-  background: var(--akcent);
-  color: #ffffff;
-  text-decoration: none;           /* bez podkreślenia */
-  font-weight: 600;
-  transition: background 0.2s;     /* płynna zmiana koloru */
-}
-
-.button:hover {                    /* po najechaniu myszką */
-  background: #9f3f20;
 }
 
 /* Na telefonie (ekran węższy niż 520px) trochę mniejsze odstępy i nagłówek */

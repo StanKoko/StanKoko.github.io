@@ -1,0 +1,5 @@
+# Wszystkie wyszukiwarki mogą czytać całą stronę
+User-agent: *
+Allow: /
+
+Sitemap: https://stankoko.pl/sitemap.xml

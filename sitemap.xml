@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Mapa strony dla Google: lista wszystkich adresów -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://stankoko.pl/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stankoko.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stankoko.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stankoko.pl/de/"/>
+  </url>
+  <url>
+    <loc>https://stankoko.pl/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stankoko.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stankoko.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stankoko.pl/de/"/>
+  </url>
+  <url>
+    <loc>https://stankoko.pl/de/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stankoko.pl/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stankoko.pl/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stankoko.pl/de/"/>
+  </url>
+</urlset>
