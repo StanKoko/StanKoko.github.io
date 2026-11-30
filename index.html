@@ -6,24 +6,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stanisław Kokociński</title>
   <meta name="description" content="Stanisław Kokociński: Berlin, Delivery Hero, cloud kitchens, podróże i dobre jedzenie.">
+  <!-- Czcionki z Google Fonts: Fraunces do nagłówka, Inter do tekstu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <!-- Podpinamy plik z wyglądem strony -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- To, co widać na stronie -->
-  <main>
+  <!-- Karta na środku ekranu -->
+  <main class="card">
+    <p class="eyebrow">Berlin · Delivery Hero</p>
     <h1>Stanisław Kokociński</h1>
-    <p class="lead">Mieszkam w Berlinie i pracuję w Delivery Hero,
-      gdzie zajmuję się cloud kitchens, czyli kuchniami, które gotują
-      wyłącznie na dostawę.</p>
+
+    <p class="lead">Pracuję w Delivery Hero, gdzie zajmuję się cloud kitchens,
+      czyli kuchniami, które gotują wyłącznie na dostawę.</p>
+
     <p>Po pracy najchętniej ruszam w drogę: z rodziną i nie tylko.
       W każdym nowym miejscu szukam dobrego jedzenia, bo najlepiej
-      poznaje się je przez talerz.</p>
-    <p>Odwiedzone miejsca opisuję w Mapach Google: mam tam już ponad
-      15 tysięcy opinii, zdjęć i poprawek.</p>
-    <!-- Przycisk to zwykły link (a) z klasą "button" -->
-    <a class="button" href="https://www.google.com/maps/contrib/104309009591052962432"
-       target="_blank" rel="noopener">Zobacz moje miejsca w Mapach Google</a>
+      poznaje się je przez talerz. Nie odmówię też dobremu muzeum
+      ani porządnemu szlakowi w górach.</p>
+
+    <!-- Lista zainteresowań jako małe "plakietki" -->
+    <ul class="tags">
+      <li>🍜 Jedzenie</li>
+      <li>✈️ Podróże</li>
+      <li>🏛️ Muzea</li>
+      <li>🥾 Hiking</li>
+    </ul>
+
+    <!-- Sekcja z linkiem do ulubionych miejsc -->
+    <section class="places">
+      <h2>Miejsca, które zrobiły na mnie największe wrażenie</h2>
+      <p>Wybrane spośród ponad 15 tysięcy moich opinii i zdjęć w Mapach Google.</p>
+      <a class="button" href="https://maps.app.goo.gl/QGSAUvFKRDvKxYqa8"
+         target="_blank" rel="noopener">Otwórz listę w Mapach Google →</a>
+    </section>
   </main>
 </body>
 </html>
