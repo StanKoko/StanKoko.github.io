@@ -5,14 +5,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stanisław Kokociński · Berlin, Delivery Hero</title>
-  <meta name="description" content="Stanisław Kokociński (Stanislaw Kokocinski), based in Berlin. Cloud kitchen finance at Delivery Hero, travel, good food, museums and hiking.">
+  <meta name="description" content="Stanisław Kokociński (Stanislaw Kokocinski), based in Berlin. Cloud kitchen finance at Delivery Hero, running, travel, good food, museums and hiking.">
   <!-- Główny adres tej wersji językowej (dla Google) -->
   <link rel="canonical" href="https://stankoko.pl/en/">
-  <!-- Podgląd linku, gdy ktoś wklei go np. na Messengerze albo LinkedInie -->
+  <!-- Podgląd linku na WhatsAppie, Messengerze, LinkedInie itd. -->
   <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:title" content="Stanisław Kokociński · Berlin, Delivery Hero">
-  <meta property="og:description" content="Stanisław Kokociński (Stanislaw Kokocinski), based in Berlin. Cloud kitchen finance at Delivery Hero, travel, good food, museums and hiking.">
+  <meta property="og:description" content="Stanisław Kokociński (Stanislaw Kokocinski), based in Berlin. Cloud kitchen finance at Delivery Hero, running, travel, good food, museums and hiking.">
   <meta property="og:url" content="https://stankoko.pl/en/">
+  <meta property="og:image" content="https://stankoko.pl/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Kolor paska przeglądarki na telefonie -->
+  <meta name="theme-color" content="#f3eee6">
   <!-- Dane dla Google: kim jest osoba opisana na stronie (schema.org) -->
   <script type="application/ld+json">
   {
@@ -21,6 +28,7 @@
     "name": "Stanisław Kokociński",
     "alternateName": "Stanislaw Kokocinski",
     "url": "https://stankoko.pl/",
+    "image": "https://stankoko.pl/og-image.png",
     "homeLocation": { "@type": "Place", "name": "Berlin" },
     "worksFor": { "@type": "Organization", "name": "Delivery Hero" },
     "knowsLanguage": ["pl", "en", "de"],
@@ -35,14 +43,21 @@
   <link rel="alternate" hreflang="en" href="https://stankoko.pl/en/">
   <link rel="alternate" hreflang="de" href="https://stankoko.pl/de/">
   <link rel="alternate" hreflang="x-default" href="https://stankoko.pl/">
+  <!-- Tryb ciemny: włącza się wieczorem (19:00-7:00) albo gdy telefon/komputer ma ciemny motyw -->
+  <script>
+    var godzina = new Date().getHours();
+    var wieczor = godzina >= 19 || godzina < 7;
+    var ciemnySystem = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (wieczor || ciemnySystem) document.documentElement.dataset.theme = "dark";
+  </script>
   <!-- Czcionki z Google Fonts: Fraunces do nagłówka, Inter do tekstu -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <!-- Ikonka w karcie przeglądarki (zamiast szarego globusa) -->
+  <!-- Ikonka w karcie przeglądarki -->
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <!-- Podpinamy plik z wyglądem strony (wspólny dla wszystkich języków) -->
+  <!-- Plik z wyglądem strony (wspólny dla wszystkich języków) -->
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -55,7 +70,7 @@
       <a href="../de/" lang="de">DE</a>
     </nav>
 
-    <!-- Monogram w kółku (na miejsce zdjęcia, gdy będzie nowe) -->
+    <!-- Monogram w kółku -->
     <div class="monogram" aria-hidden="true">SK</div>
     <p class="eyebrow">Berlin · Delivery Hero</p>
     <h1>Stanisław Kokociński</h1>
@@ -70,8 +85,7 @@
       and beyond. Wherever I go, I look for good food, because the best
       way to get to know a place is through its plate. I’ll never say no
       to a good museum or a proper mountain hike either. The places
-      I fell in love with, the ones that left the biggest impression,
-      I keep <a href="https://maps.app.goo.gl/QGSAUvFKRDvKxYqa8" target="_blank" rel="noopener">on this list in Google Maps</a>.</p>
+      I fell in love with are <a href="https://maps.app.goo.gl/QGSAUvFKRDvKxYqa8" target="_blank" rel="noopener">on this list in Google Maps</a>.</p>
 
     <!-- Lista zainteresowań jako małe "plakietki" -->
     <ul class="tags">
@@ -79,9 +93,100 @@
       <li>✈️ Travel</li>
       <li>🏛️ Museums</li>
       <li>🥾 Hiking</li>
+      <li>🏃 Running</li>
       <li>📊 Finance</li>
     </ul>
 
+    <!-- Ulubione miejsca: każda kategoria to mała karta -->
+    <section>
+      <h2>My favourites</h2>
+      <div class="favs">
+      <div class="fav">
+        <h3><span aria-hidden="true">🌶️</span> Restaurants</h3>
+        <ul>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Chuan%20Garden%20Berlin" target="_blank" rel="noopener">Chuan Garden</a>
+            <span class="where">Berlin</span>
+            <span class="note">Lately I love spicy food, and this is where I get my fix.</span>
+          </li>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Modra%20Kuchnia%20Pozna%C5%84" target="_blank" rel="noopener">Modra Kuchnia</a>
+            <span class="where">Poznań</span>
+            <span class="note">For when I miss Polish flavours.</span>
+          </li>
+        </ul>
+      </div>
+      <div class="fav">
+        <h3><span aria-hidden="true">🏛️</span> Museums</h3>
+        <ul>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Deutsches%20Technikmuseum%20Berlin" target="_blank" rel="noopener">Deutsches Technikmuseum</a>
+            <span class="where">Berlin</span>
+            <span class="note">My kids’ favourite of the museums near home.</span>
+          </li>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Van%20Gogh%20Museum%20Amsterdam" target="_blank" rel="noopener">Van Gogh Museum</a>
+            <span class="where">Amsterdam</span>
+            <span class="note">One of the two that impressed me most.</span>
+          </li>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Mercedes-Benz%20Museum%20Stuttgart" target="_blank" rel="noopener">Mercedes-Benz Museum</a>
+            <span class="where">Stuttgart</span>
+            <span class="note">And the other one.</span>
+          </li>
+        </ul>
+      </div>
+      <div class="fav">
+        <h3><span aria-hidden="true">🍦</span> Ice cream</h3>
+        <ul>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Duo%20Sicilian%20Ice%20Cream%20Berlin" target="_blank" rel="noopener">Duo</a>
+            <span class="where">Berlin</span>
+            <span class="note">Simply the best, and the portions are huge.</span>
+          </li>
+        </ul>
+      </div>
+      <div class="fav">
+        <h3><span aria-hidden="true">🏔️</span> Places</h3>
+        <ul>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Suttuu-Bulak%20Kyrgyzstan" target="_blank" rel="noopener">Holy Lake (Suttuu-Bulak)</a>
+            <span class="where">Kyrgyzstan</span>
+            <span class="note">Endless space and true wilderness.</span>
+          </li>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Engelberg%20Switzerland" target="_blank" rel="noopener">Engelberg</a>
+            <span class="where">Switzerland</span>
+            <span class="note">Looks like a postcard.</span>
+          </li>
+        </ul>
+      </div>
+      </div>
+    </section>
+
+    <!-- Bieganie i najbliższe starty -->
+    <section>
+      <h2>Running</h2>
+      <p>I run everything from Berlin’s streets to mountain trails, often together with my family. Here’s where you can catch me next:</p>
+      <ol class="races">
+      <li>
+        <time datetime="2027-04-18"><span class="day">18</span><span class="mon">Apr</span></time>
+        <div><a href="https://berlin-laeuft.de/s25berlin/" target="_blank" rel="noopener">S25 Berlin</a><span class="where">Berlin</span></div>
+      </li>
+      <li>
+        <time datetime="2027-04-25"><span class="day">25</span><span class="mon">Apr</span></time>
+        <div><a href="https://spreewaldmarathon.de/wpswm/" target="_blank" rel="noopener">Spreewaldmarathon</a><span class="where">Burg / Lübbenau</span></div>
+      </li>
+      <li>
+        <time datetime="2027-06-06"><span class="day">6</span><span class="mon">Jun</span></time>
+        <div><a href="https://potsdam-schloesserlauf.de/" target="_blank" rel="noopener">ProPotsdam Schlösserlauf</a><span class="where">Potsdam</span></div>
+      </li>
+      <li>
+        <time datetime="2027-06-25"><span class="day">25</span><span class="mon">Jun</span></time>
+        <div><a href="https://www.sachsentrail.de/" target="_blank" rel="noopener">SachsenTrail</a><span class="where">Breitenbrunn, Ore Mountains</span></div>
+      </li>
+      </ol>
+    </section>
   </main>
 </body>
 </html>

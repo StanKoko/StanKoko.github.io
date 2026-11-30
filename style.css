@@ -7,6 +7,22 @@
   --tekst: #1d1b19;        /* główny tekst */
   --szary: #6b645c;        /* tekst pomocniczy */
   --akcent: #c2522d;       /* kolor przewodni (terakota) */
+  --akcent-hover: #9f3f20; /* akcent po najechaniu myszką */
+  --linia: #e8e0d4;        /* cienkie linie i ramki */
+  --cien: rgba(60, 40, 20, 0.10);
+}
+
+/* Tryb ciemny: te same nazwy kolorów, inne wartości.
+   Włącza go mały skrypt w index.html (wieczorem albo przy ciemnym motywie systemu). */
+:root[data-theme="dark"] {
+  --tlo: #171513;
+  --karta: #211e1b;
+  --tekst: #f2ece4;
+  --szary: #b3aa9f;
+  --akcent: #e07a52;
+  --akcent-hover: #f09a76;
+  --linia: #36312c;
+  --cien: rgba(0, 0, 0, 0.45);
 }
 
 body {
@@ -24,11 +40,12 @@ body {
 
 .card {
   position: relative;              /* żeby przełącznik języka mógł stać w rogu */
-  max-width: 600px;
+  max-width: 680px;
+  width: 100%;
   background: var(--karta);
   padding: 48px 40px;
   border-radius: 24px;             /* zaokrąglone rogi */
-  box-shadow: 0 20px 50px rgba(60, 40, 20, 0.10);   /* delikatny cień */
+  box-shadow: 0 20px 50px var(--cien);   /* delikatny cień */
 }
 
 .lang {                            /* przełącznik języka w prawym górnym rogu */
@@ -106,8 +123,10 @@ p a {                              /* linki w tekście */
   text-underline-offset: 3px;      /* podkreślenie trochę niżej, ładniej wygląda */
 }
 
-p a:hover {
-  color: #9f3f20;
+p a:hover,
+.fav a:hover,
+.races a:hover {
+  color: var(--akcent-hover);
 }
 
 .tags {                            /* plakietki z zainteresowaniami */
@@ -125,6 +144,119 @@ p a:hover {
   background: var(--tlo);
   font-size: 0.95rem;
   font-weight: 500;
+}
+
+/* Sekcje "Moje ulubione" i "Bieganie" */
+section {
+  border-top: 1px solid var(--linia);
+  margin-top: 36px;
+  padding-top: 28px;
+}
+
+h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.5rem;
+  margin: 0 0 16px;
+}
+
+.favs {                            /* siatka kart z ulubionymi */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));   /* 2 kolumny na komputerze, 1 na telefonie */
+  gap: 14px;
+}
+
+.fav {                             /* jedna karta kategorii */
+  background: var(--tlo);
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 0 0 10px;
+}
+
+.fav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.fav li {
+  margin-bottom: 12px;
+}
+
+.fav li:last-child {               /* ostatni element bez odstępu na dole */
+  margin-bottom: 0;
+}
+
+.fav a,
+.races a {
+  color: var(--tekst);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.where {                           /* miasto / kraj */
+  color: var(--akcent);
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-left: 6px;
+}
+
+.note {                            /* krótki komentarz pod nazwą */
+  display: block;
+  color: var(--szary);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.races {                           /* lista najbliższych biegów */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.races li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--linia);
+}
+
+.races li:last-child {
+  border-bottom: none;
+}
+
+.races time {                      /* "kalendarzyk" z datą */
+  flex: none;
+  width: 56px;
+  padding: 6px 0;
+  border-radius: 12px;
+  background: var(--tlo);
+  text-align: center;
+  line-height: 1.1;
+}
+
+.day {
+  display: block;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--akcent);
+}
+
+.mon {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--szary);
+}
+
+.races .where {
+  display: block;
+  margin-left: 0;
 }
 
 /* Na telefonie (ekran węższy niż 520px) trochę mniejsze odstępy i nagłówek */
