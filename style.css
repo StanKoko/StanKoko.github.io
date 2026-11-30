@@ -30,6 +30,16 @@ body {
   box-shadow: 0 20px 50px rgba(60, 40, 20, 0.10);   /* delikatny cień */
 }
 
+.photo {                           /* okrągłe zdjęcie */
+  display: block;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;              /* 50% = idealne koło */
+  object-fit: cover;
+  margin-bottom: 24px;
+  border: 4px solid var(--tlo);
+}
+
 .eyebrow {                         /* mały napis nad nazwiskiem */
   margin: 0 0 8px;
   font-size: 0.85rem;
