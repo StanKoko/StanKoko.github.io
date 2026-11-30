@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <!-- Ustawienia strony: kodowanie znaków, dopasowanie do telefonu, tytuł karty -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stanisław Kokociński</title>
+  <meta name="description" content="Stanisław Kokociński: Berlin, Delivery Hero, Finanzen für Cloud Kitchens, Reisen und gutes Essen.">
+  <!-- Informacja dla Google, że ta strona ma wersje w 3 językach -->
+  <link rel="alternate" hreflang="pl" href="https://stankoko.pl/">
+  <link rel="alternate" hreflang="en" href="https://stankoko.pl/en/">
+  <link rel="alternate" hreflang="de" href="https://stankoko.pl/de/">
+  <!-- Czcionki z Google Fonts: Fraunces do nagłówka, Inter do tekstu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Ikonka w karcie przeglądarki (zamiast szarego globusa) -->
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <!-- Podpinamy plik z wyglądem strony (wspólny dla wszystkich języków) -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <!-- Karta na środku ekranu -->
+  <main class="card">
+    <!-- Przełącznik języka: każdy język to osobna strona -->
+    <nav class="lang" aria-label="Sprache wählen">
+      <a href="../" lang="pl">PL</a>
+      <a href="../en/" lang="en">EN</a>
+      <a href="../de/" lang="de" aria-current="page">DE</a>
+    </nav>
+
+    <img class="photo" src="../zdjecie.jpg" alt="Foto von Stanisław Kokociński" width="120" height="120">
+    <p class="eyebrow">Berlin · Delivery Hero</p>
+    <h1>Stanisław Kokociński</h1>
+
+    <p class="lead">Ich arbeite bei Delivery Hero und kümmere mich dort um die
+      finanzielle Seite von Cloud Kitchens, also Küchen, die ausschließlich für die Lieferung kochen.</p>
+
+    <p>Ich finde, man sollte alles gut durchrechnen. Zahlen, Finanzen und alles,
+      was dazugehört, machen mir einfach Spaß, auch nach Feierabend.</p>
+
+    <p>Nach der Arbeit bin ich am liebsten unterwegs: mit der Familie,
+      aber nicht nur. Überall suche ich nach gutem Essen, denn einen Ort
+      lernt man am besten über seine Küche kennen. Zu einem guten Museum
+      oder einer schönen Bergwanderung sage ich auch nie Nein.</p>
+
+    <!-- Lista zainteresowań jako małe "plakietki" -->
+    <ul class="tags">
+      <li>🍜 Essen</li>
+      <li>✈️ Reisen</li>
+      <li>🏛️ Museen</li>
+      <li>🥾 Wandern</li>
+      <li>📊 Finanzen</li>
+    </ul>
+
+    <!-- Sekcja z linkiem do ulubionych miejsc -->
+    <section class="places">
+      <h2>Orte, die ich liebe</h2>
+      <p>Meine Liste der Orte, die mich am meisten beeindruckt haben.</p>
+      <a class="button" href="https://maps.app.goo.gl/QGSAUvFKRDvKxYqa8"
+         target="_blank" rel="noopener">Liste in Google Maps öffnen →</a>
+    </section>
+  </main>
+</body>
+</html>

@@ -23,11 +23,38 @@ body {
 }
 
 .card {
+  position: relative;              /* żeby przełącznik języka mógł stać w rogu */
   max-width: 600px;
   background: var(--karta);
   padding: 48px 40px;
   border-radius: 24px;             /* zaokrąglone rogi */
   box-shadow: 0 20px 50px rgba(60, 40, 20, 0.10);   /* delikatny cień */
+}
+
+.lang {                            /* przełącznik języka w prawym górnym rogu */
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  gap: 4px;
+}
+
+.lang a {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--szary);
+  text-decoration: none;
+}
+
+.lang a:hover {
+  color: var(--tekst);
+}
+
+.lang a[aria-current="page"] {     /* aktualnie wybrany język */
+  background: var(--tlo);
+  color: var(--akcent);
 }
 
 .photo {                           /* okrągłe zdjęcie */
