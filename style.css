@@ -186,6 +186,7 @@ h3 {
 }
 
 .fav a,
+.fav .name,                        /* nazwa bez linku, np. potrawa */
 .races a {
   color: var(--tekst);
   font-weight: 600;
