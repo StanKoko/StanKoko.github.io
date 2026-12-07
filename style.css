@@ -255,6 +255,31 @@ h3 {
   margin-left: 0;
 }
 
+.reads {                           /* lista polecanych tekstów */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.reads li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--linia);
+}
+
+.reads li:last-child {
+  border-bottom: none;
+}
+
+.reads .name {
+  color: var(--tekst);
+  font-weight: 600;
+}
+
+.reads .where {                    /* źródło w osobnej linii pod tytułem */
+  display: block;
+  margin: 2px 0 4px;
+}
+
 /* Na telefonie (ekran węższy niż 520px) trochę mniejsze odstępy i nagłówek */
 @media (max-width: 520px) {
   .card { padding: 32px 22px; }
