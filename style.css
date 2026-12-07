@@ -288,23 +288,28 @@ h3 {
   color: var(--tekst);
 }
 
-.pics {                            /* zdjęcia z jednego dnia obok siebie */
-  display: grid;
+.pics {                            /* zdjęcia z jednego dnia w rzędzie, całe, bez przycinania */
+  display: flex;
   gap: 8px;
+  align-items: flex-start;
 }
-.pics.n2 { grid-template-columns: 1fr 1fr; }
-.pics.n3 { grid-template-columns: 1fr 1fr 1fr; }
-.pics.n4 { grid-template-columns: 1fr 1fr; }
+.pics + .pics { margin-top: 8px; }
 
 .pics img {
-  width: 100%;
-  aspect-ratio: 4 / 3;             /* wszystkie kafelki tej samej wielkości */
-  object-fit: cover;
+  flex-basis: 0;                   /* szerokość wg proporcji zdjęcia (flex-grow w HTML), więc ta sama wysokość */
+  min-width: 0;
+  height: auto;
   border-radius: 12px;
   display: block;
   background: var(--tlo);
 }
-.pics.n1 img { aspect-ratio: 3 / 2; }
+
+.pics.n1 img {                     /* jedno zdjęcie: całe, ale nie wyższe niż 600 px */
+  flex: none;
+  width: auto;
+  max-width: 100%;
+  max-height: 600px;
+}
 
 /* Link do dziennika na stronie głównej */
 .journal-link {
