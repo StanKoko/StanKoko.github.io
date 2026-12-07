@@ -260,3 +260,58 @@ h3 {
   .card { padding: 32px 22px; }
   h1 { font-size: 2.1rem; }
 }
+
+/* Strona "Dziennik": jeden dzień = jedno zdanie i zdjęcia */
+.eyebrow a { color: inherit; text-decoration: none; }
+.eyebrow a:hover { color: var(--akcent-hover); }
+
+.journal {
+  list-style: none;
+  padding: 0;
+  margin: 32px 0 0;
+}
+
+.journal li {
+  border-top: 1px solid var(--linia);
+  padding: 24px 0;
+}
+
+.journal .when {                   /* miesiąc i miejsce */
+  margin: 0 0 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--akcent);
+}
+
+.journal .what {                   /* zdanie Stana */
+  margin: 0 0 14px;
+  color: var(--tekst);
+}
+
+.pics {                            /* zdjęcia z jednego dnia obok siebie */
+  display: grid;
+  gap: 8px;
+}
+.pics.n2 { grid-template-columns: 1fr 1fr; }
+.pics.n3 { grid-template-columns: 1fr 1fr 1fr; }
+.pics.n4 { grid-template-columns: 1fr 1fr; }
+
+.pics img {
+  width: 100%;
+  aspect-ratio: 4 / 3;             /* wszystkie kafelki tej samej wielkości */
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+  background: var(--tlo);
+}
+.pics.n1 img { aspect-ratio: 3 / 2; }
+
+/* Link do dziennika na stronie głównej */
+.journal-link {
+  display: inline-block;
+  margin-top: 4px;
+  color: var(--akcent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.journal-link:hover { color: var(--akcent-hover); }

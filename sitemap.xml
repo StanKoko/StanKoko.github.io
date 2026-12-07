@@ -19,4 +19,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://stankoko.pl/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://stankoko.pl/de/"/>
   </url>
+  <url>
+    <loc>https://stankoko.pl/dziennik/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stankoko.pl/dziennik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stankoko.pl/en/journal/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stankoko.pl/de/tagebuch/"/>
+  </url>
+  <url>
+    <loc>https://stankoko.pl/en/journal/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stankoko.pl/dziennik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stankoko.pl/en/journal/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stankoko.pl/de/tagebuch/"/>
+  </url>
+  <url>
+    <loc>https://stankoko.pl/de/tagebuch/</loc>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://stankoko.pl/dziennik/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stankoko.pl/en/journal/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://stankoko.pl/de/tagebuch/"/>
+  </url>
 </urlset>
