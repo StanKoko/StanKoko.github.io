@@ -304,11 +304,13 @@ h3 {
   background: var(--tlo);
 }
 
-.pics.n1 img {                     /* jedno zdjęcie: całe, ale nie wyższe niż 600 px */
-  flex: none;
+.pics.n1 { display: block; }        /* jedno zdjęcie: zwykły blok, więc przeglądarka trzyma proporcje */
+.pics.n1 img {                     /* całe, nie szersze niż strona i nie wyższe niż 600 px */
   width: auto;
+  height: auto;
   max-width: 100%;
   max-height: 600px;
+  object-fit: contain;
 }
 
 /* Link do dziennika na stronie głównej */
