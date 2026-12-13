@@ -42,6 +42,7 @@ body {
   position: relative;              /* żeby przełącznik języka mógł stać w rogu */
   max-width: 680px;
   width: 100%;
+  min-width: 0;                    /* na telefonie karta może się zwęzić do szerokości ekranu */
   background: var(--karta);
   padding: 48px 40px;
   border-radius: 24px;             /* zaokrąglone rogi */
