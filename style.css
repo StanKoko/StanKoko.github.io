@@ -323,3 +323,21 @@ h3 {
   text-decoration: none;
 }
 .journal-link:hover { color: var(--akcent-hover); }
+
+/* Dziennik: linki do miesięcy na górze strony */
+.months {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.months a {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--tlo);
+  color: var(--tekst);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.months a:hover { color: var(--akcent); }
